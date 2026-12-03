@@ -1,0 +1,10 @@
+[package]
+name = "filament-media-library"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.99"
+description = "Uploads, conversions and a media picker. Unofficial Filament Rust plugin."
+repository = "https://github.com/Filament-Rust/filament-media-library"
+
+[dependencies]
